@@ -1,6 +1,4 @@
-# Cursive integration
-
-##### before opening freshly generated project in cursive (it make things more easy):
+#### before opening freshly generated project in cursive (it make things more easy):
 
 1. in build.boot, add [darongmean/boot-lein-generate "0.1.1" :scope "test"] to dependencies
 
@@ -8,7 +6,7 @@
 
 3. open a terminal and run: "boot lein-generate dev"
 
-##### open the project in intelliJ
+#### open the project in intelliJ
 
 1. in cursive menu goto: run/Edit configurations...
 
